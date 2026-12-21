@@ -1,25 +1,26 @@
 {
-  "version": "1.6.14",
-  "notes": "- בדיקת עדכונים: פעם ביום התוכנה בודקת אם יש גרסה חדשה ומציעה להתקין אותה (רק עם סיסמה ואישור). בהגדרות: \"בדוק עכשיו\" ומתג לבדיקה האוטומטית.\r\n- תיקון: בדיקת השומר ברקע (schtasks) לא נתקעת יותר אם הפקודה לא מסתיימת.\r\n- מעכשיו כל גרסה נבנית אוטומטית בגיטהב, עם הקומפיילר של Windows.",
+  "version": "1.6.18",
+  "notes": "- חדש: רשימה לבנה – דף חדש בסרגל הצד. כשהיא פועלת, אצל משתמשים רגילים רצים רק Windows ומה שאישרת. חשבונות מנהל לא מוגבלים.\r\n- עדכונים חתומים: התוכנה מתקינה רק עדכון שמשה חתם עליו במפתח הפרטי שלו.\r\n- השומר ברקע רץ גם כשהמחשב הנייד על סוללה (קודם עצר בלי מטען).\r\n- חסימה לא נכבית יותר לבד בגלל תקלה רגעית; הזמן היומי ומצב לימוד נספרים גם כשהשומר כבוי.\r\n- הסרת פריט שהנעילה שלו לא בוטלה משאירה אותו ברשימה עם הסבר, במקום להשאיר נעילה בלי רישום.\r\n- קובץ hosts נשמר בקידוד המקורי שלו ובצעד אחד.\r\n- בדיקה חדשה במצב אבטחה: האם משתמש רגיל יכול לשנות את תיקיית התוכנה.\r\n- ועוד תיקונים מבדיקת הקוד המלאה.\r\n- מתאימה לכל גרסאות Windows 10 ו-11, גם ישנות שאין בהן .NET Framework 4.7.2.\r\n- תוקן כפתור \"הוסף תוכנה\" שנחתך בעמוד הרשימה הלבנה.\r\n- מפתח בעלים חדש (מזהה BF86-7AAA) לקודי שחזור ולחתימת עדכונים.\r\n- עדכונים מיידיים: גרסה חדשה מגיעה מיד כשהיא מתפרסמת, בלי המתנה של 5 דקות למטמון של גיטהב.",
   "date": "2026-12-21",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/AdminBlock_v1.6.14.exe",
-      "sha256": "7bc2a876abf5284ba503a6c18c23d71fa3e8276067be5c9be73f5e7969757240",
-      "size": 960512
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/AdminBlock_v1.6.18.exe",
+      "sha256": "ed0bbaccbe37bca46824706c7a5ed0e6a50ae22c8544a58e019854be71fd67d6",
+      "size": 996864
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/Lang/ar.json",
-      "sha256": "de4466d7846fb497bbe428b94c3f95c0987983d76ed3289c86cab222631b3a23",
-      "size": 29012
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/Lang/ar.json",
+      "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
+      "size": 33659
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/Lang/ru.json",
-      "sha256": "a75696021fdf61107d5bad587db7cc8c3d8d121bb8b546bfa0f15d7f3634cec5",
-      "size": 34712
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/Lang/ru.json",
+      "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
+      "size": 40284
     }
-  ]
+  ],
+  "sig": "JW9JP-JABCP-MMKW0-QGHTR-V9KM8-1Z6QG-31XBK-SN3XQ-MKK1Y-KEM1M-FV7FS-N9XS7-EHYXC-G22CQ-T5YHR-E0ETP-01MBX-HRSHT-9RM12-KD00Z-TCR"
 }
