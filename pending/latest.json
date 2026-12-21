@@ -1,26 +1,25 @@
 {
-  "version": "1.6.19",
-  "notes": "- תוקנה התצוגה: ב-1.6.18 המרווחים והגדלים בחלון גדלו בטעות על מסכים מסוימים. הכל חזר למראה הקודם.",
+  "version": "1.6.20",
+  "notes": "- מראה חדש לכפתורים העליונים ולשוניות הצד: כפתורי הוספה בכחול, מחיקה וחסימה באדום, ביטול חסימה בירוק, והלשונית הפעילה בכחול מלא. בהגדרות אפשר לבחור מראה אחר: מוגבה, גוון אחד או קלאסי.\r\n- הקרדיט \"נבנה ונכתב על ידי משה מזרחי\" מופיע עכשיו גם בחלון הראשי.\r\n- חלון \"אודות\" נסגר גם במקש ESC.\r\n- הגלילה בעכבר איטית ונוחה יותר, והגלילה בגרירת אצבע עובדת במסך מגע.\r\n- הקובץ שבתוך קובץ ה-zip נקרא עכשיו AdminBlock_v1.6.20.exe, עם מספר הגרסה בשם.",
   "date": "2026-12-21",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/AdminBlock_v1.6.19.exe",
-      "sha256": "44fff88ddc21f73005a1febfc6317fe954569c58e8549d352cc8a875db485320",
-      "size": 996864
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.20/AdminBlock_v1.6.20.exe",
+      "sha256": "5fc8f5f7104a9245bf9b8d54ce7e0b902e8a78e73165d26216a89901c7fd05c5",
+      "size": 1001472
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/Lang/ar.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.20/Lang/ar.json",
       "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
       "size": 33659
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/Lang/ru.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.20/Lang/ru.json",
       "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
       "size": 40284
     }
-  ],
-  "sig": "8YZ8A-50RAH-6WWB2-D6WE5-74FV1-2CRNH-2X6R8-PA6HH-VBWE6-3W6P6-KYWEP-8SYYP-S220R-QPPZJ-GE1XV-M31BX-Z7DDX-0A5CR-3P1TN-C9YKE-CA0"
+  ]
 }
