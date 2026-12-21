@@ -1,0 +1,25 @@
+{
+  "version": "1.6.14",
+  "notes": "- בדיקת עדכונים: פעם ביום התוכנה בודקת אם יש גרסה חדשה ומציעה להתקין אותה (רק עם סיסמה ואישור). בהגדרות: \"בדוק עכשיו\" ומתג לבדיקה האוטומטית.\r\n- תיקון: בדיקת השומר ברקע (schtasks) לא נתקעת יותר אם הפקודה לא מסתיימת.\r\n- מעכשיו כל גרסה נבנית אוטומטית בגיטהב, עם הקומפיילר של Windows.",
+  "date": "2026-12-21",
+  "files": [
+    {
+      "path": "AdminBlock.exe",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/AdminBlock_v1.6.14.exe",
+      "sha256": "7bc2a876abf5284ba503a6c18c23d71fa3e8276067be5c9be73f5e7969757240",
+      "size": 960512
+    },
+    {
+      "path": "Lang/ar.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/Lang/ar.json",
+      "sha256": "de4466d7846fb497bbe428b94c3f95c0987983d76ed3289c86cab222631b3a23",
+      "size": 29012
+    },
+    {
+      "path": "Lang/ru.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.14/Lang/ru.json",
+      "sha256": "a75696021fdf61107d5bad587db7cc8c3d8d121bb8b546bfa0f15d7f3634cec5",
+      "size": 34712
+    }
+  ]
+}
