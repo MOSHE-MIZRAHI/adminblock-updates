@@ -1,26 +1,26 @@
 {
-  "version": "1.6.18",
-  "notes": "- חדש: רשימה לבנה – דף חדש בסרגל הצד. כשהיא פועלת, אצל משתמשים רגילים רצים רק Windows ומה שאישרת. חשבונות מנהל לא מוגבלים.\r\n- עדכונים חתומים: התוכנה מתקינה רק עדכון שמשה חתם עליו במפתח הפרטי שלו.\r\n- השומר ברקע רץ גם כשהמחשב הנייד על סוללה (קודם עצר בלי מטען).\r\n- חסימה לא נכבית יותר לבד בגלל תקלה רגעית; הזמן היומי ומצב לימוד נספרים גם כשהשומר כבוי.\r\n- הסרת פריט שהנעילה שלו לא בוטלה משאירה אותו ברשימה עם הסבר, במקום להשאיר נעילה בלי רישום.\r\n- קובץ hosts נשמר בקידוד המקורי שלו ובצעד אחד.\r\n- בדיקה חדשה במצב אבטחה: האם משתמש רגיל יכול לשנות את תיקיית התוכנה.\r\n- ועוד תיקונים מבדיקת הקוד המלאה.\r\n- מתאימה לכל גרסאות Windows 10 ו-11, גם ישנות שאין בהן .NET Framework 4.7.2.\r\n- תוקן כפתור \"הוסף תוכנה\" שנחתך בעמוד הרשימה הלבנה.\r\n- מפתח בעלים חדש (מזהה BF86-7AAA) לקודי שחזור ולחתימת עדכונים.\r\n- עדכונים מיידיים: גרסה חדשה מגיעה מיד כשהיא מתפרסמת, בלי המתנה של 5 דקות למטמון של גיטהב.",
+  "version": "1.6.19",
+  "notes": "- תוקנה התצוגה: ב-1.6.18 המרווחים והגדלים בחלון גדלו בטעות על מסכים מסוימים. הכל חזר למראה הקודם.",
   "date": "2026-12-21",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/AdminBlock_v1.6.18.exe",
-      "sha256": "ed0bbaccbe37bca46824706c7a5ed0e6a50ae22c8544a58e019854be71fd67d6",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/AdminBlock_v1.6.19.exe",
+      "sha256": "44fff88ddc21f73005a1febfc6317fe954569c58e8549d352cc8a875db485320",
       "size": 996864
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/Lang/ar.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/Lang/ar.json",
       "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
       "size": 33659
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.18/Lang/ru.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.19/Lang/ru.json",
       "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
       "size": 40284
     }
   ],
-  "sig": "JW9JP-JABCP-MMKW0-QGHTR-V9KM8-1Z6QG-31XBK-SN3XQ-MKK1Y-KEM1M-FV7FS-N9XS7-EHYXC-G22CQ-T5YHR-E0ETP-01MBX-HRSHT-9RM12-KD00Z-TCR"
+  "sig": "8YZ8A-50RAH-6WWB2-D6WE5-74FV1-2CRNH-2X6R8-PA6HH-VBWE6-3W6P6-KYWEP-8SYYP-S220R-QPPZJ-GE1XV-M31BX-Z7DDX-0A5CR-3P1TN-C9YKE-CA0"
 }
