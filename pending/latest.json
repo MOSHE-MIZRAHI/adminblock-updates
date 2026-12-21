@@ -12,14 +12,14 @@
     {
       "path": "Lang/ar.json",
       "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.17/Lang/ar.json",
-      "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
-      "size": 33659
+      "sha256": "32bd2add66e6b709957ed7d5e98cacfbde6d50064ad75a38f3e61fdde3818cd3",
+      "size": 33351
     },
     {
       "path": "Lang/ru.json",
       "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.17/Lang/ru.json",
-      "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
-      "size": 40284
+      "sha256": "db7cdbdba108d6a0c7d20f287e02e56ce79c0d74307439c1da704e5c7bc8596b",
+      "size": 39976
     }
   ]
 }
