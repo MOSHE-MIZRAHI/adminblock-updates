@@ -1,26 +1,26 @@
 {
-  "version": "1.6.21",
-  "notes": "- אחרי עדכון אוטומטי, שם הקובץ בתיקייה מתעדכן למספר הגרסה החדשה (למשל AdminBlock_v1.6.21.exe). רישום תפריט \"חסום\" בסייר מתעדכן אוטומטית לשם החדש.\r\n- ניקוי אוטומטי של קבצי .old שנשארו מגרסאות קודמות.",
+  "version": "1.6.22",
+  "notes": "- תוקנה הגלילה במסך מגע: גרירת אצבע (או עט) גוללת עכשיו את כל הדפים והרשימות. הנגיעה הקצרה ממשיכה ללחוץ כרגיל.",
   "date": "2026-12-21",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.21/AdminBlock_v1.6.21.exe",
-      "sha256": "a7dd6abb567f5d89e8f03ecb7ccf4e636ecf4396ff73393e76b32add1d1fcae5",
-      "size": 1001984
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/AdminBlock_v1.6.22.exe",
+      "sha256": "e9b3dcabb94bc808b9e62eaf0bfaf19fbe22f70da5edb76f09d5a93bc703efb3",
+      "size": 1003008
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.21/Lang/ar.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/Lang/ar.json",
       "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
       "size": 33659
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.21/Lang/ru.json",
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/Lang/ru.json",
       "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
       "size": 40284
     }
   ],
-  "sig": "DY247-PR7DZ-YBWNZ-DDGQS-J2CRY-5729W-48V00-KNXGG-7HZE7-WXJXQ-XF5G2-11R9J-MNDN8-VQRFN-9BDQD-44NHE-R8RMZ-VPAQD-BSPXF-A4PH8-76R"
+  "sig": "ZSW3G-DZ504-3H5VA-26E77-HARVS-SB7FJ-MJPAT-H6X1C-AYFTW-2871B-1VQ96-7H0T4-E3FM0-HBY2A-QQ88S-7PYHP-R716N-E1MGP-TQWWK-2B1MP-TT0"
 }
