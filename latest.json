@@ -1,26 +1,26 @@
 {
-  "version": "1.6.22",
-  "notes": "- תוקנה הגלילה במסך מגע: גרירת אצבע (או עט) גוללת עכשיו את כל הדפים והרשימות. הנגיעה הקצרה ממשיכה ללחוץ כרגיל.",
-  "date": "2026-12-21",
+  "version": "1.6.23",
+  "notes": "- בדיקה מקיפה של כל הקוד ותיקון עשרות תקלות.\r\n- תיקון חשוב: תוכנה עם לוח שעות יכלה להישאר חסומה גם אחרי שבוטלה החסימה.\r\n- מגבלה יומית ומצב לימודים עובדים עכשיו גם על תוכנות עם לוח שעות. הגדלת מגבלה פותחת את התוכנה מיד, ושינה של המחשב לא נספרת כזמן שימוש.\r\n- שינוי אזור הזמן ב-Windows כבר לא עוקף לוחות זמנים ומגבלות.\r\n- רשימה לבנה: אי אפשר לנעול את המנהל בחוץ בטעות, והכיבוי תמיד מחזיר את Windows למצב רגיל.\r\n- אבטחה: הסיסמה נדרשת שוב אחרי שינה או נעילת מסך, וגם לייצוא. הגנה חזקה יותר על התיקייה המוגנת.\r\n- חלונית אישור לפני הפעלה או כיבוי של השומר, תפריט הסייר ופטור למנהלים.\r\n- אחרי עדכון, קיצורי הדרך עוברים לשם הקובץ החדש.\r\n- גלילה עדינה יותר במשטח מגע, וגלילה לצדדים בטבלאות במסך מגע.\r\n- התרגום לערבית ולרוסית הושלם.",
+  "date": "2026-12-22",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/AdminBlock_v1.6.22.exe",
-      "sha256": "e9b3dcabb94bc808b9e62eaf0bfaf19fbe22f70da5edb76f09d5a93bc703efb3",
-      "size": 1003008
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/AdminBlock_v1.6.23.exe",
+      "sha256": "96b4c86377b0ec0b099097fcc6ebacb95323d866efd930a46b8a3403be6582ae",
+      "size": 1020416
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/Lang/ar.json",
-      "sha256": "5579d3a0c34e3825d2b3c944d56eeae135aafb261a2ed861046d2dbf0771bc40",
-      "size": 33659
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/Lang/ar.json",
+      "sha256": "6f6321c050b6b14b8d36622038a900bcf639d3b1200256090c0de13f9dbe9916",
+      "size": 57760
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.22/Lang/ru.json",
-      "sha256": "8700e768c15f67c449f09f7846ea1f05259d3c7a36e8e65d18b98033ab69b809",
-      "size": 40284
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/Lang/ru.json",
+      "sha256": "cb18ace93f348f649fe7817bdd788c7f98c1f46b89494c35a4f91d1626b621a3",
+      "size": 69228
     }
   ],
-  "sig": "ZSW3G-DZ504-3H5VA-26E77-HARVS-SB7FJ-MJPAT-H6X1C-AYFTW-2871B-1VQ96-7H0T4-E3FM0-HBY2A-QQ88S-7PYHP-R716N-E1MGP-TQWWK-2B1MP-TT0"
+  "sig": "CCGRM-NNM54-HTT58-HM8G5-TKRET-V1ZS9-BQFYB-9BDTC-N763S-XK5D4-WRYSN-Y0BNT-J11E5-PSW00-KAS7Y-N9PXG-B4KV8-AVENC-EHZDB-6V3BZ-TPR"
 }
