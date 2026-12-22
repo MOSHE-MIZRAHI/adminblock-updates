@@ -1,26 +1,26 @@
 {
-  "version": "1.6.23",
-  "notes": "- בדיקה מקיפה של כל הקוד ותיקון עשרות תקלות.\r\n- תיקון חשוב: תוכנה עם לוח שעות יכלה להישאר חסומה גם אחרי שבוטלה החסימה.\r\n- מגבלה יומית ומצב לימודים עובדים עכשיו גם על תוכנות עם לוח שעות. הגדלת מגבלה פותחת את התוכנה מיד, ושינה של המחשב לא נספרת כזמן שימוש.\r\n- שינוי אזור הזמן ב-Windows כבר לא עוקף לוחות זמנים ומגבלות.\r\n- רשימה לבנה: אי אפשר לנעול את המנהל בחוץ בטעות, והכיבוי תמיד מחזיר את Windows למצב רגיל.\r\n- אבטחה: הסיסמה נדרשת שוב אחרי שינה או נעילת מסך, וגם לייצוא. הגנה חזקה יותר על התיקייה המוגנת.\r\n- חלונית אישור לפני הפעלה או כיבוי של השומר, תפריט הסייר ופטור למנהלים.\r\n- אחרי עדכון, קיצורי הדרך עוברים לשם הקובץ החדש.\r\n- גלילה עדינה יותר במשטח מגע, וגלילה לצדדים בטבלאות במסך מגע.\r\n- התרגום לערבית ולרוסית הושלם.",
+  "version": "1.6.24",
+  "notes": "- ערבית ורוסית נמצאות עכשיו בתוך התוכנה, בלי קבצים נוספים.\r\n- טבלאות: העמודות תמיד ממלאות בדיוק את החלון, וגרירה משנה רק את שתי העמודות הסמוכות.\r\n- חלון קטן: סרגל הצד והגדרות מסתדרים לפי המקום ולא עולים זה על זה.\r\n- שעות: אפשר להקליד שעה מדויקת (לחיצה כפולה על טווח), והשומר אוכף אותה בדיוק גם כשהתוכנה סגורה.\r\n- אפשר להקליד את מספר הדקות לבקשת סיסמה. הסיסמה נדרשת שוב רק אחרי הזמן שקבעת או כש-Windows ננעל.\r\n- כפתור חדש לערכת הנושא: בהיר או כהה.\r\n- \"אפליקציות חנות\" ו\"אבחון\" עוצבו מחדש, והאבחון מוצג מימין לשמאל.\r\n- חלוניות כן/לא נסגרות גם ב-X וב-ESC.\r\n- האבחון מזהה הפניות של תוכנות אחרות, למשל Defender Control.\r\n- תיקוני מצבי קצה במגבלה יומית, במצב לימודים ובייבוא רשימה.",
   "date": "2026-12-22",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/AdminBlock_v1.6.23.exe",
-      "sha256": "96b4c86377b0ec0b099097fcc6ebacb95323d866efd930a46b8a3403be6582ae",
-      "size": 1020416
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.24/AdminBlock_v1.6.24.exe",
+      "sha256": "19d39ffb01fd1c672cd109cf319f2bf8d67d8db94cc8a38a9914f467a1ad625f",
+      "size": 1169920
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/Lang/ar.json",
-      "sha256": "6f6321c050b6b14b8d36622038a900bcf639d3b1200256090c0de13f9dbe9916",
-      "size": 57760
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.24/Lang/ar.json",
+      "sha256": "97d5e5bce0f3510fe3f4c548c531bc3f9b6f3ef75733f773d18a1c419dbc04b3",
+      "size": 59109
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.23/Lang/ru.json",
-      "sha256": "cb18ace93f348f649fe7817bdd788c7f98c1f46b89494c35a4f91d1626b621a3",
-      "size": 69228
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.24/Lang/ru.json",
+      "sha256": "2171e8e1d1b203a08331c2c33f16d21dc6c43de1d04ea8848f5ae8efba006309",
+      "size": 70764
     }
   ],
-  "sig": "CCGRM-NNM54-HTT58-HM8G5-TKRET-V1ZS9-BQFYB-9BDTC-N763S-XK5D4-WRYSN-Y0BNT-J11E5-PSW00-KAS7Y-N9PXG-B4KV8-AVENC-EHZDB-6V3BZ-TPR"
+  "sig": "S6SQ3-FQE8H-F1A5C-A97W2-XW82D-SC93C-ZSE87-K03G7-MQCQF-JWW0V-FWZ5N-8CEW0-KGYEV-8V5NZ-QZHHW-J6FBQ-RY81G-FW3TX-7AP9X-PSWW2-SS0"
 }
