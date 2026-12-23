@@ -1,25 +1,25 @@
 {
-  "version": "1.6.25",
-  "notes": "- חדש: פתיחה זמנית עם סיסמה. לחיצה ימנית על תוכנה חסומה (או בתוך הרשימה), סיסמה, ובוחרים 15 דקות, 30 דקות, שעה או עד חצות. בסוף הזמן החסימה חוזרת לבד.\r\n- בערך דקה לפני הסוף מופיעה הודעה, ואז התוכנה נסגרת.\r\n- חדש בהגדרות: \"בקש סיסמה בפתיחת התוכנה\". כבוי כברירת מחדל.\r\n- כדי לראות את האפשרות בלחיצה ימנית, מפעילים בהגדרות את \"תפריט לחצן ימני בסייר\".",
+  "version": "1.6.26",
+  "notes": "- חדש: עמוד \"משתמשים\". אפשר לחסום רק למשתמש מסוים במחשב: תוכנות, תיקיות, אפליקציות חנות, אתרים ורשימה לבנה. שעות, מגבלה יומית ופרופילים עובדים גם שם.\r\n- חדש: חסימת אינטרנט למשתמש אחד בלבד. שאר המשתמשים ממשיכים כרגיל.\r\n- חדש: פתיחה זמנית עם סיסמה, בלחיצה ימנית על תוכנה חסומה או מתוך הרשימה. בוחרים זמן מוכן, מקלידים דקות או קובעים שעה. בסוף הזמן החסימה חוזרת לבד, ודקה לפני כן מופיעה הודעה.\r\n- סייר הקבצים מתרענן לבד אחרי פתיחה זמנית.\r\n- שעות וזמנים מדויקים יותר: החסימה חוזרת בשעה שנקבעה.\r\n- חדש בהגדרות: \"בקש סיסמה בפתיחת התוכנה\". כבוי כברירת מחדל.\r\n- כדי לראות את האפשרות בלחיצה ימנית, מפעילים בהגדרות את \"תפריט לחצן ימני בסייר\".",
   "date": "2026-12-23",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.25/AdminBlock_v1.6.25.exe",
-      "sha256": "667ff0a2f4095b8e6459deb940921e717de122c993eb260130caee63d8edfc48",
-      "size": 1188864
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.26/AdminBlock_v1.6.26.exe",
+      "sha256": "4ca1b9d0ad0de67e12a45a7234178b1e1aa746436cee4dd22f517a71974bd678",
+      "size": 1256960
     },
     {
       "path": "Lang/ar.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.25/Lang/ar.json",
-      "sha256": "a6c74710d31a91dbe950d1aed1f1264772f8e0cbfcdc498656071b906e55967e",
-      "size": 61104
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.26/Lang/ar.json",
+      "sha256": "97853996933d17f3284f886c5f25bc8031c84523eb3a4b5ac9470cb9fa7ae6c5",
+      "size": 67241
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.25/Lang/ru.json",
-      "sha256": "0fa56e8721e3590efb9348fbfdc47bf3ea4682d69b54caa25d9e34656c04c74f",
-      "size": 72988
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.26/Lang/ru.json",
+      "sha256": "d676f778f24a4b360987283318d70bcd49e579f8ca3c03ae82c6b04162d933f8",
+      "size": 80098
     }
   ]
 }
