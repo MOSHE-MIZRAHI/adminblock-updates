@@ -1,19 +1,19 @@
 {
-  "version": "1.6.38",
-  "notes": "- חדש: ערכת הנושא Hershel. עיצוב נקי ורגוע בסגנון Windows 11, לצד הרגילה. בכל אחת מהן אפשר לבחור בהיר או כהה, בהגדרות.\r\n- תוקן: דיסק און קי מאושר התנתק והתחבר שוב אחרי האישור, ולפעמים האישור נשכח. עכשיו התקן מאושר לא מנותק.\r\n- חדש: כשהעכבר עומד על מתג, מופיע הסבר קצר: מה המצב עכשיו ומה יקרה בלחיצה.\r\n- סימון החיפוש בירוק.\r\n- הערבית הוסרה.\r\n- תצוגה: במסך מוגדל ל-150% החלון כבר לא צפוף, ונראה כמו ב-100% וב-125%.",
+  "version": "1.6.39",
+  "notes": "- חדש: ערכת הנושא Hershel. עיצוב נקי ורגוע בסגנון Windows 11, לצד הרגילה. בכל אחת מהן אפשר לבחור בהיר או כהה, בהגדרות. ב-Hershel ההגדרות מחולקות לקטגוריות.\r\n- שמות ברורים יותר: \"מצב אבטחה\" נקרא עכשיו \"הקשחת חסימה\", ו\"ניסיונות חסומים\" נקרא \"יומן אירועים\".\r\n- תוקן: דיסק און קי מאושר התנתק והתחבר שוב אחרי האישור, ולפעמים האישור נשכח. עכשיו התקן מאושר לא מנותק.\r\n- חדש: כשהעכבר עומד על מתג, מופיע הסבר קצר: מה המצב עכשיו ומה יקרה בלחיצה.\r\n- סימון החיפוש בירוק, בערכה הרגילה.\r\n- הערבית הוסרה.\r\n- תצוגה: במסך מוגדל ל-150% החלון כבר לא צפוף, ונראה כמו ב-100% וב-125%.",
   "date": "2026-12-26",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.38/AdminBlock_v1.6.38.exe",
-      "sha256": "7192b6e3307131634e7bbaaccb78bf31b73393e75710bd87519dc7633416d3a5",
-      "size": 1492480
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.39/AdminBlock_v1.6.39.exe",
+      "sha256": "b5720ea0edbbde1315d8c2fdd9a1c496f1bb74fa5d0eb3e6894438e86993b610",
+      "size": 1507840
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.38/Lang/ru.json",
-      "sha256": "8a29507e737ceefe6a4d7c8712adf161af11eb023952c3b227992ba940d27b68",
-      "size": 108218
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.39/Lang/ru.json",
+      "sha256": "a8c44dd9191a6fedb418e4dcad79a7c7009113e59c2ed9bc64e8d38da14722a3",
+      "size": 108978
     }
   ]
 }
