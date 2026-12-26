@@ -1,20 +1,19 @@
 {
-  "version": "1.6.39",
-  "notes": "- חדש: ערכת הנושא Hershel. עיצוב נקי ורגוע בסגנון Windows 11, לצד הרגילה. בכל אחת מהן אפשר לבחור בהיר או כהה, בהגדרות. ב-Hershel ההגדרות מחולקות לקטגוריות.\r\n- שמות ברורים יותר: \"מצב אבטחה\" נקרא עכשיו \"הקשחת חסימה\", ו\"ניסיונות חסומים\" נקרא \"יומן אירועים\".\r\n- תוקן: דיסק און קי מאושר התנתק והתחבר שוב אחרי האישור, ולפעמים האישור נשכח. עכשיו התקן מאושר לא מנותק.\r\n- חדש: כשהעכבר עומד על מתג, מופיע הסבר קצר: מה המצב עכשיו ומה יקרה בלחיצה.\r\n- סימון החיפוש בירוק, בערכה הרגילה.\r\n- הערבית הוסרה.\r\n- תצוגה: במסך מוגדל ל-150% החלון כבר לא צפוף, ונראה כמו ב-100% וב-125%.",
+  "version": "1.6.41",
+  "notes": "- חדש: \"מיקום מוגן ושילוב מקשים\" בהגדרות. אפשר להעביר את התוכנה לתיקייה שמשתמש רגיל לא יכול למחוק (יש כפתור לתיקייה מומלצת), להסתיר אותה, ולבחור שילוב מקשים שפותח אותה. השילוב עובד גם בלי להעביר.\r\n- ב-Hershel חלון הסיסמה, חלוניות ההודעה ושאר החלונות הקטנים בסגנון Windows 11.",
   "date": "2026-12-26",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.39/AdminBlock_v1.6.39.exe",
-      "sha256": "b5720ea0edbbde1315d8c2fdd9a1c496f1bb74fa5d0eb3e6894438e86993b610",
-      "size": 1507840
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.41/AdminBlock_v1.6.41.exe",
+      "sha256": "d83092d01be6c91ee440231a837a56d4a2aa3a95adeb10a984b0271d7e87d75b",
+      "size": 1548288
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.39/Lang/ru.json",
-      "sha256": "a8c44dd9191a6fedb418e4dcad79a7c7009113e59c2ed9bc64e8d38da14722a3",
-      "size": 108978
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.41/Lang/ru.json",
+      "sha256": "e070a10dc9f520dc1857054a32188fba45744b575ffe23b7fd715178b6f448a0",
+      "size": 114469
     }
-  ],
-  "sig": "9Y0KQ-78P4X-6HWM5-TRZM6-0QB7Y-N71T2-ZCWMX-Z48QN-ADEW1-D2SFX-SHRY6-A1XMY-X2AJK-RS97N-8YJH4-CR096-1JYJV-CRNVA-07W78-42EW4-BG0"
+  ]
 }
