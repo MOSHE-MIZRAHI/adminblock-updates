@@ -1,20 +1,19 @@
 {
-  "version": "1.6.41",
-  "notes": "- חדש: \"מיקום מוגן ושילוב מקשים\" בהגדרות. אפשר להעביר את התוכנה לתיקייה שמשתמש רגיל לא יכול למחוק (יש כפתור לתיקייה מומלצת), להסתיר אותה, ולבחור שילוב מקשים שפותח אותה. השילוב עובד גם בלי להעביר.\r\n- ב-Hershel חלון הסיסמה, חלוניות ההודעה ושאר החלונות הקטנים בסגנון Windows 11.",
-  "date": "2026-12-26",
+  "version": "1.6.42",
+  "notes": "- חדש: \"רק אתרים שאישרת\". בכלים מתקדמים, באריח \"אתרים\", אפשר לפתוח רק את האתרים שברשימה שלך ולחסום את כל השאר. לכולם או למשתמש מסוים, ב-Chrome, ‏Edge, ‏Brave ו-Firefox. דפדפנים מוכרים אחרים, כמו Opera, נחסמים בזמן הזה.\r\n- תוקן: חסימת אתרים (וגם אתרי וידאו) למשתמש מסוים לא פעלה ב-Firefox.\r\n- אחרי שינוי ברשימת האתרים, התוכנה מציעה לסגור דפדפנים שפתוחים או רצים ברקע, כדי שהשינוי יחול מיד.",
+  "date": "2026-12-27",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.41/AdminBlock_v1.6.41.exe",
-      "sha256": "d83092d01be6c91ee440231a837a56d4a2aa3a95adeb10a984b0271d7e87d75b",
-      "size": 1548288
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.42/AdminBlock_v1.6.42.exe",
+      "sha256": "d02c03b615562fda2675c0105020b2f7a40a87350abda0910583bb2bf3d54300",
+      "size": 1573888
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.41/Lang/ru.json",
-      "sha256": "e070a10dc9f520dc1857054a32188fba45744b575ffe23b7fd715178b6f448a0",
-      "size": 114469
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.42/Lang/ru.json",
+      "sha256": "5f43c9f5f610fa669f39f43d18f844fbc3af40cf3c1f20dcc079617f315c2db9",
+      "size": 117856
     }
-  ],
-  "sig": "Q4YXW-FJ5TM-VPCT4-CQFTG-XW20J-1PFQB-ES0FJ-DFK3S-539SN-HXQN1-8Q4KJ-1TCHJ-56WZG-VVBGX-QWH41-V4RGX-0DZQB-MZRW4-WY9VD-5MSZ7-6YR"
+  ]
 }
