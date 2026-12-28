@@ -1,20 +1,19 @@
 {
-  "version": "1.6.42",
-  "notes": "- חדש: \"רק אתרים שאישרת\". בכלים מתקדמים, באריח \"אתרים\", אפשר לפתוח רק את האתרים שברשימה שלך ולחסום את כל השאר. לכולם או למשתמש מסוים, ב-Chrome, ‏Edge, ‏Brave ו-Firefox. דפדפנים מוכרים אחרים, כמו Opera, נחסמים בזמן הזה.\r\n- תוקן: חסימת אתרים (וגם אתרי וידאו) למשתמש מסוים לא פעלה ב-Firefox.\r\n- אחרי שינוי ברשימת האתרים, התוכנה מציעה לסגור דפדפנים שפתוחים או רצים ברקע, כדי שהשינוי יחול מיד.",
+  "version": "1.6.43",
+  "notes": "- חדש: \"לאפשר סרטוני YouTube מוטמעים\". בחלון האתרים, בלשונית \"אתרים מאושרים\", סימון אחד מאפשר לנגן סרטונים שמופיעים בתוך אתר מאושר. האתר של YouTube עצמו נשאר חסום. כבוי כל עוד לא סימנת.\r\n- אם אתר שאישרת למשתמש מסוים חסום לכל המחשב בגלל חסימת אתרי וידאו, התוכנה אומרת את זה ומסבירה מה לעשות.",
   "date": "2026-12-27",
   "files": [
     {
       "path": "AdminBlock.exe",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.42/AdminBlock_v1.6.42.exe",
-      "sha256": "d02c03b615562fda2675c0105020b2f7a40a87350abda0910583bb2bf3d54300",
-      "size": 1573888
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.43/AdminBlock_v1.6.43.exe",
+      "sha256": "235dfd79cf523db239779c919a616adafabc4b27c1e485a279f436313867c9bc",
+      "size": 1580544
     },
     {
       "path": "Lang/ru.json",
-      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.42/Lang/ru.json",
-      "sha256": "5f43c9f5f610fa669f39f43d18f844fbc3af40cf3c1f20dcc079617f315c2db9",
-      "size": 117856
+      "url": "https://raw.githubusercontent.com/MOSHE-MIZRAHI/adminblock-updates/main/v1.6.43/Lang/ru.json",
+      "sha256": "a80c0cdb218f02469539f9b7b05ba7e6c98e114691f077c6336e243445eb705e",
+      "size": 119247
     }
-  ],
-  "sig": "KCV5H-9958B-9NP1F-3JK4K-1QWB4-TVQCC-88SDR-41RX2-PS8YE-WYCR6-RS7BS-4BVY2-FKGJ3-6FGDW-SJCVM-Z64FK-VKS08-DHKZ9-MSMMT-G9806-RC8"
+  ]
 }
